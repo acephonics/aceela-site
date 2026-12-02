@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ace English | Speaking-first American English for Grades 1–6</title>
+<meta name="description" content="Ace English is a premium, speaking-first American English course for Grades 1–6, made for Arabic-speaking children and built to work hand in hand with Ace Phonics.">
+<meta property="og:title" content="Ace English | Speaking-first American English for Grades 1–6">
+<meta property="og:description" content="A premium English course where children talk from day one. Student Book, Workbook, Teacher's Guide, audio, videos, Talk Cards, readers and a digital platform.">
+<meta property="og:image" content="https://aceela.com/assets/og.jpg">
+<meta property="og:url" content="https://aceela.com/">
+<meta name="theme-color" content="#FFC928">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F2A44; --navy-2:#2A3757; --yellow:#FFC928; --orange:#F28C28; --orange-deep:#E07A10;
+  --paper:#FFFFFF; --soft:#F5F7FA; --line:#E3E8EF; --muted:#5B6680;
+  --blue:#2F6FD1; --red:#E23B3B; --teal:#1FA89A; --purple:#8E5BC7; --green:#3FAE49; --coral:#FF7A6B;
+  --r:20px; --shadow:0 10px 30px rgba(31,42,68,.10); --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--navy);background:var(--paper);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.005em}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:"Fredoka";font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep)}
+.eyebrow::before{content:"";width:18px;height:4px;border-radius:2px;background:var(--orange)}
+.lead{font-size:20px;color:var(--muted);max-width:640px}
+.sec-head{max-width:760px;margin-bottom:48px}
+.sec-head h2{margin:10px 0 14px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.center .lead{margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:"Fredoka";font-weight:600;font-size:18px;padding:14px 26px;border-radius:999px;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 6px 0 #0f1629}
+.btn-navy:hover{box-shadow:0 8px 0 #0f1629}
+.btn-line{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav-logo img{height:46px;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:700;font-size:16px}
+.nav ul a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.nav ul a:hover{border-color:var(--yellow)}
+.nav .btn{padding:10px 20px;font-size:16px}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;border-radius:12px;color:var(--navy)}
+.menu-btn svg{width:28px;height:28px}
+
+/* hero */
+.hero{background:var(--yellow);position:relative;padding:64px 0 88px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--orange)}
+.hero .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.35) 2px,transparent 2.5px);background-size:28px 28px;mask-image:linear-gradient(90deg,transparent,#000 60%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center}
+.hero-logo{width:min(290px,70%);margin-bottom:18px;filter:drop-shadow(0 6px 0 rgba(31,42,68,.12))}
+.hero h1{font-size:clamp(34px,4.3vw,52px);margin-bottom:18px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(255,255,255,.75) 62%)}
+.hero p.lead{color:var(--navy);opacity:.88;margin-bottom:30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-ctas .btn{font-size:17px;padding:13px 22px}
+.hero-ctas .btn-line{background:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{background:rgba(255,255,255,.7);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.hero-art{position:relative}
+.hero-card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 20px 50px rgba(31,42,68,.18);transform:rotate(1.2deg)}
+.hero-card img{border-radius:20px}
+.hero-ace{position:absolute;left:-64px;bottom:-84px;width:140px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.22));animation:bob 4s ease-in-out infinite}
+.bubble{position:absolute;left:-28px;top:-26px;background:var(--navy);color:#fff;font-family:"Fredoka";font-weight:600;font-size:20px;padding:10px 18px;border-radius:18px 18px 18px 4px;box-shadow:var(--shadow)}
+.bubble span{color:var(--yellow)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.launch{margin-top:18px;font-weight:700;font-size:15px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.ticks{list-style:none;display:grid;gap:14px;margin-top:26px}
+.ticks li{display:flex;gap:14px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:28px;height:28px;margin-top:2px;border-radius:9px;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFC928' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/18px no-repeat}
+.covers{position:relative;height:520px}
+.covers img{position:absolute;width:62%;border-radius:10px;box-shadow:0 24px 50px rgba(31,42,68,.25)}
+.covers .c1{left:0;top:30px;transform:rotate(-6deg)}
+.covers .c2{right:0;top:0;transform:rotate(5deg)}
+.covers .ace{position:absolute;width:120px;right:-10px;bottom:-10px;box-shadow:none;border-radius:0;filter:drop-shadow(0 10px 10px rgba(0,0,0,.2))}
+
+/* grades */
+.grades{background:var(--soft)}
+.stage-tag{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-family:"Fredoka";font-weight:600;font-size:18px}
+.stage-tag small{font-family:"Nunito";font-weight:600;color:var(--muted);font-size:15px}
+.grade-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:40px}
+.grade{background:#fff;border-radius:var(--r);padding:26px 24px 24px;border-top:8px solid var(--c);box-shadow:0 2px 0 var(--line)}
+.grade .num{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.grade .num b{font-family:"Fredoka";font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.grade .lvl{font-size:13px;font-weight:800;background:var(--soft);border-radius:999px;padding:4px 10px}
+.grade h3{font-size:28px;margin-bottom:6px}
+.grade .age{color:var(--muted);font-size:15px;margin-bottom:14px}
+.grade ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.grade li{font-size:13.5px;font-weight:700;background:var(--soft);border-radius:8px;padding:4px 9px}
+
+/* speaking */
+.speak{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.speak .eyebrow{color:var(--yellow)}
+.speak .eyebrow::before{background:var(--yellow)}
+.speak .lead{color:#C9D2E3}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:10px 0 56px}
+.stat{background:var(--navy-2);border-radius:var(--r);padding:26px 22px}
+.stat strong{display:block;font-family:"Fredoka";font-weight:700;font-size:48px;color:var(--yellow);line-height:1}
+.stat span{display:block;margin-top:10px;color:#DCE3F0;font-size:16px}
+.speak-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cycle{display:grid;gap:12px}
+.week{background:var(--navy-2);border-radius:16px;padding:18px 20px}
+.week h4{color:var(--yellow);font-size:17px;margin-bottom:8px}
+.week p{font-size:15.5px;color:#DCE3F0}
+.week p b{color:#fff}
+.ladder{background:#fff;color:var(--navy);border-radius:var(--r);padding:28px;position:relative}
+.ladder h3{margin-bottom:6px}
+.ladder p{color:var(--muted);font-size:16px;margin-bottom:16px}
+.rungs{display:grid;gap:8px}
+.rung{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15.5px}
+.rung span{flex:none;font-family:"Fredoka";font-size:13px;width:52px;text-align:center;padding:4px 0;border-radius:8px;background:var(--yellow)}
+.ladder .ace{position:absolute;right:-18px;top:-70px;width:110px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.25))}
+
+/* package */
+.pack{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.item{background:var(--soft);border-radius:var(--r);padding:26px;display:flex;gap:18px;align-items:flex-start;transition:transform .15s,box-shadow .15s}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow);background:#fff}
+.ico{flex:none;width:54px;height:54px;border-radius:14px;background:var(--navy);display:grid;place-items:center}
+.ico svg{width:28px;height:28px;stroke:var(--yellow);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.item h3{font-size:20px;margin-bottom:4px}
+.item p{font-size:15.5px;color:var(--muted)}
+.also{margin-top:26px;text-align:center;color:var(--muted);font-size:16px}
+.also b{color:var(--navy)}
+
+/* sample */
+.sample{background:var(--soft)}
+.sample-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.sample-top .sec-head{margin-bottom:0}
+.unit-badge{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:12px 18px;box-shadow:0 2px 0 var(--line)}
+.unit-badge b{background:var(--navy);color:var(--yellow);font-family:"Fredoka";border-radius:10px;padding:5px 12px;font-size:15px}
+.unit-badge span{font-family:"Fredoka";font-weight:600;font-size:20px}
+.pages{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.page{background:none;border:0;padding:0;text-align:left;cursor:zoom-in;font:inherit;color:inherit}
+.page img{border-radius:10px;box-shadow:0 10px 24px rgba(31,42,68,.16);transition:transform .2s}
+.page:hover img{transform:translateY(-6px) rotate(-.6deg)}
+.page figcaption{margin-top:12px;font-weight:800;font-size:15px}
+.page figcaption small{display:block;font-weight:600;color:var(--muted);font-size:13.5px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,760px);max-height:92vh;margin:auto}
+dialog::backdrop{background:rgba(15,22,41,.8)}
+dialog img{max-height:86vh;width:auto;border-radius:10px}
+dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:24px;cursor:pointer}
+
+/* characters */
+.ace-intro{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center;background:linear-gradient(135deg,#FFF6D6,#FFE9CF);border-radius:28px;padding:32px 40px;margin-bottom:44px}
+.ace-intro img{width:200px;margin:-60px auto -20px;filter:drop-shadow(0 14px 14px rgba(0,0,0,.2))}
+.ace-intro h3{font-size:32px;margin-bottom:8px}
+.cast{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cast figure{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.cast figure img{width:100%}
+.cast figcaption{padding:20px 24px 24px}
+.cast figcaption h3{margin-bottom:6px}
+.cast figcaption p{color:var(--muted);font-size:16px}
+.cast .wide{grid-column:1 / -1;display:grid;grid-template-columns:1.25fr 1fr;align-items:center}
+.swatches{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.swatches i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:13px;font-weight:700;background:var(--soft);border-radius:999px;padding:3px 10px 3px 4px}
+.swatches i::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--s)}
+
+/* phonics */
+.phonics-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.map-row{display:grid;grid-template-columns:120px 1fr 1fr;align-items:center;border-top:1px solid var(--line)}
+.map-row:first-child{border-top:0;background:var(--navy);color:#fff;font-family:"Fredoka";font-weight:600;font-size:15px}
+.map-row>div{padding:14px 18px;font-size:15.5px}
+.map-row>div:first-child{font-weight:800}
+.map-row:nth-child(n+2):nth-child(even){background:var(--soft)}
+.map-row .pill{display:inline-block;background:#FFF1C2;border-radius:8px;padding:2px 8px;font-weight:800;font-size:14px}
+
+/* contact */
+.contact{background:var(--yellow);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--orange)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.contact .eyebrow{color:var(--navy)}
+.contact .eyebrow::before{background:var(--navy)}
+.contact .lead{color:var(--navy);opacity:.88}
+.offer{background:#fff;border-radius:28px;padding:32px;box-shadow:0 20px 50px rgba(31,42,68,.15);position:relative}
+.offer h3{font-size:26px;margin-bottom:14px}
+.offer .ticks{margin:0 0 26px}
+.offer .btn{width:100%;justify-content:center}
+.offer .note{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
+.offer .ace{position:absolute;right:-30px;top:-86px;width:120px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.2))}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+footer{background:var(--navy);color:#C9D2E3;padding:48px 0;font-size:15px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.foot img{height:44px;width:auto;background:#fff;border-radius:12px;padding:6px 10px}
+.foot a{color:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-ace{animation:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:1040px){
+  .nav ul{display:none}
+  .menu-btn{display:grid;place-items:center}
+  .nav.open ul{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px;box-shadow:var(--shadow)}
+  .nav.open ul a{display:block;padding:12px 0;border:0;border-bottom:1px solid var(--line)}
+  .pages{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  body{font-size:17px}
+  section{padding:72px 0}
+  .hero{padding:40px 0 92px}
+  .hero-grid,.about-grid,.speak-grid,.phonics-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .hero-ace{width:110px;left:-6px;bottom:-70px}
+  .bubble{left:8px;top:-22px;font-size:17px}
+  .covers{height:400px;max-width:460px;margin:0 auto}
+  .grade-row,.pack{grid-template-columns:1fr 1fr}
+  .cast,.cast .wide{grid-template-columns:1fr}
+  .ace-intro{grid-template-columns:1fr;text-align:center;padding:28px 24px;margin-top:40px}
+  .ace-intro img{width:160px;margin:-80px auto 0}
+  .ladder .ace{display:none}
+  .offer .ace{width:96px;right:-6px;top:-74px}
+  .nav .btn{display:none}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .grade-row,.pack{grid-template-columns:1fr}
+  .pages{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:12px}
+  .stat{padding:20px 16px}
+  .stat strong{font-size:38px}
+  .map-row{grid-template-columns:84px 1fr 1fr}
+  .map-row>div{padding:12px 10px;font-size:14px}
+  .hero-ctas .btn{width:100%;justify-content:center}
+  .nav-logo img{height:40px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" id="nav" aria-label="Main">
+    <a class="nav-logo" href="#top" aria-label="Ace English home"><img src="assets/logo.webp" alt="Ace English" width="900" height="367"></a>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#grades">Grades 1&#8288;–&#8288;6</a></li>
+      <li><a href="#speaking">Speaking first</a></li>
+      <li><a href="#package">The package</a></li>
+      <li><a href="#sample">Sample pages</a></li>
+      <li><a href="#characters">Characters</a></li>
+      <li><a href="#phonics">Ace Phonics</a></li>
+    </ul>
+    <a class="btn btn-navy" href="#contact">For schools</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <img class="hero-logo" src="assets/logo.webp" alt="Ace English" width="900" height="367">
+      <h1>Children who <em>speak</em> English, from the very first day.</h1>
+      <p class="lead">Ace English is a premium American English course for Grades 1&#8288;–&#8288;6, made for Arabic-speaking children. Every lesson starts with talk, every unit ends with a performance, and every page is full of friends children love.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-navy" href="#contact">Request a sample for your school</a>
+        <a class="btn btn-line" href="#sample">See Unit 1 pages</a>
+      </div>
+      <div class="chips" aria-label="Key facts">
+        <span class="chip">Grades 1&#8288;–&#8288;6</span>
+        <span class="chip">American English</span>
+        <span class="chip">40%+ speaking and listening</span>
+        <span class="chip">Pairs with Ace Phonics</span>
+      </div>
+      <p class="launch">Launching July 2027 for the 2027&#8288;–&#8288;28 school year.</p>
+    </div>
+    <div class="hero-art">
+      <div class="hero-card"><img src="assets/ace_street_lineup.webp" alt="The Ace Street friends: Pam, Max, Tim, Meg, Gus in his wheelchair, Jet the pup, Gran, Dad, Mom and Uncle Ed" width="1600" height="800"></div>
+      <img class="hero-ace" src="assets/ace_high_five.webp" alt="Ace, the orange letter-A mascot, waving" width="440" height="520">
+      <div class="bubble" aria-hidden="true">Hello! I'm <span>Ace</span>!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">What is Ace English?</span>
+      <h2 style="margin:10px 0 16px">A complete English course built around one goal: confident speakers.</h2>
+      <p class="lead">Ace English is the English A.L. course for primary school. It gives children the words, grammar, reading and writing skills they need, and it gives them something more important: lots of time to use English out loud, every single day.</p>
+      <ul class="ticks">
+        <li><span><b>8 units a year, 24 sessions each,</b> with a clear routine teachers can follow from day one.</span></li>
+        <li><span><b>Real reading and writing strategies:</b> story elements, main idea, inference, theme, text structure, topic sentences, fact and opinion, and more.</span></li>
+        <li><span><b>Mapped to international levels,</b> from Pre-A1 in Grade 1 to A2 in Grade 6, with practice for the Cambridge Young Learners exams.</span></li>
+        <li><span><b>Made for our children:</b> characters they recognize, topics from their world, and a window on the wider world in every unit.</span></li>
+      </ul>
+    </div>
+    <div class="covers reveal" aria-label="Grade 1 book covers">
+      <img class="c1" src="assets/cover_wb.webp" alt="Ace English Grade 1 Workbook cover" width="700" height="982" loading="lazy">
+      <img class="c2" src="assets/cover_sb.webp" alt="Ace English Grade 1 Student Book cover" width="700" height="982" loading="lazy">
+      <img class="ace" src="assets/ace_backpack.webp" alt="" width="450" height="520" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- GRADES -->
+<section class="grades" id="grades">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Grades 1&#8288;–&#8288;6</span>
+      <h2>Six years, one clear path.</h2>
+      <p class="lead">Each grade has its own theme, 8 topic units and two term books. Children grow with the same characters, and the language grows with them.</p>
+    </div>
+
+    <div class="stage-tag reveal">Stage 1: Grades 1&#8288;–&#8288;3 <small>with the Ace Street friends</small></div>
+    <div class="grade-row">
+      <article class="grade reveal" style="--c:var(--orange)">
+        <div class="num"><b>Grade 1</b><span class="lvl">Pre-A1</span></div>
+        <h3>My World</h3><p class="age">Ages 6&#8288;–&#8288;7 · with Ace Phonics Levels 5&#8288;–&#8288;6</p>
+        <ul><li>Hello, Friends!</li><li>My Classroom</li><li>My Family</li><li>Animal Friends</li><li>Yummy Food</li><li>Let's Play!</li></ul>
+      </article>
+      <article class="grade reveal" style="--c:var(--green)">
+        <div class="num"><b>Grade 2</b><span class="lvl">Pre-A1 Starters</span></div>
+        <h3>Around Me</h3><p class="age">Ages 7&#8288;–&#8288;8 · with Ace Phonics Levels 7&#8288;–&#8288;8</p>
+        <ul><li>My Busy Day</li><li>Around Town</li><li>Wild Animals</li><li>Healthy Me</li><li>Long Ago</li><li>A Day Out</li></ul>
+      </article>
+      <article class="grade reveal" style="--c:var(--blue)">
+        <div class="num"><b>Grade 3</b><span class="lvl">A1 Movers</span></div>
+        <h3>Discover</h3><p class="age">Ages 8&#8288;–&#8288;9 · with Ace Phonics Levels 9&#8288;–&#8288;10</p>
+        <ul><li>Wonderful Work</li><li>Wild Habitats</li><li>Amazing Cities</li><li>Clever Inventions</li><li>Weather Watch</li></ul>
+      </article>
+    </div>
+
+    <div class="stage-tag reveal">Stage 2: Grades 4&#8288;–&#8288;6 <small>with the Ace Explorers Club</small></div>
+    <div class="grade-row" style="margin-bottom:0">
+      <article class="grade reveal" style="--c:var(--teal)">
+        <div class="num"><b>Grade 4</b><span class="lvl">A1 Movers</span></div>
+        <h3>Explore</h3><p class="age">Ages 9&#8288;–&#8288;10</p>
+        <ul><li>Explorers</li><li>Ancient Egypt</li><li>Under the Sea</li><li>Into Space</li><li>Money Matters</li></ul>
+      </article>
+      <article class="grade reveal" style="--c:var(--purple)">
+        <div class="num"><b>Grade 5</b><span class="lvl">A2 Flyers</span></div>
+        <h3>Connect</h3><p class="age">Ages 10&#8288;–&#8288;11</p>
+        <ul><li>Great Minds</li><li>Natural Wonders</li><li>Tech Time</li><li>Mysteries</li><li>Showtime!</li></ul>
+      </article>
+      <article class="grade reveal" style="--c:var(--red)">
+        <div class="num"><b>Grade 6</b><span class="lvl">A2 Key</span></div>
+        <h3>Lead</h3><p class="age">Ages 11&#8288;–&#8288;12</p>
+        <ul><li>Young Changemakers</li><li>Digital Citizens</li><li>Extreme Earth</li><li>Cities of the Future</li><li>Next Steps</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section class="speak" id="speaking">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Speaking first</span>
+      <h2>In Ace English, children talk more than the teacher.</h2>
+      <p class="lead">The aim of the whole course is simple: help children speak English. So speaking is not an extra at the end of the lesson. It is how every lesson begins and how every unit ends.</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><strong>40%+</strong><span>of every unit is speaking and listening</span></div>
+      <div class="stat reveal"><strong>10 min</strong><span>of English talk for every child, in every 45-minute session</span></div>
+      <div class="stat reveal"><strong>Every</strong><span>session opens with an 8&#8288;–&#8288;10 minute Talk Warm-up</span></div>
+      <div class="stat reveal"><strong>25%</strong><span>of every term grade comes from speaking</span></div>
+    </div>
+    <div class="speak-grid">
+      <div class="cycle">
+        <div class="week reveal"><h4>Week 1 · Talk, listen, read</h4><p>Big Question talk and video, new words, a <b>listening lesson</b>, the unit story, grammar through games and a <b>Conversation Lab</b> with numbered Ace Talk Cards.</p></div>
+        <div class="week reveal"><h4>Week 2 · Act, explore, plan</h4><p>A non-fiction text, <b>drama and storytelling</b>, a second listening lesson, and a writing tool taught with "say it before you write it."</p></div>
+        <div class="week reveal"><h4>Week 3 · Write, share, perform</h4><p>Writing with a partner, a <b>show and tell, discussion or debate</b>, World Window, and a <b>speaking performance task</b> scored with a child-friendly rubric.</p></div>
+      </div>
+      <div class="ladder reveal">
+        <img class="ace" src="assets/ace_headphones.webp" alt="" width="385" height="520" loading="lazy">
+        <h3>The Classroom Language Ladder</h3>
+        <p>Children learn 6&#8288;–&#8288;8 new classroom phrases in every unit, so English becomes the language of the classroom.</p>
+        <div class="rungs">
+          <div class="rung"><span>G1</span>"Can I…?" · "Say it again, please." · "My turn!"</div>
+          <div class="rung"><span>G3</span>"I think… because…" · "I agree." · "What do you mean?"</div>
+          <div class="rung"><span>G6</span>"That's a good point, but…" · "Can you give an example?" · "To sum up…"</div>
+        </div>
+        <p style="margin:18px 0 0">At home, children record a weekly <b style="color:var(--navy)">1-minute speaking challenge</b> on the platform, so parents can hear the progress.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGE -->
+<section id="package">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">What's in the package</span>
+      <h2>Everything a school needs, in one course.</h2>
+      <p class="lead">Print, audio, video and digital, all made together, all in the same style, all with the same characters.</p>
+    </div>
+    <div class="pack">
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></div><div><h3>Student Book</h3><p>Two full-color term books per grade: stories, non-fiction, grammar, Conversation Labs, writing and World Window.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l2.5 2.5L16 11"/></svg></div><div><h3>Workbook</h3><p>A practice page for every session, with spelling, dictation, writing frames and "I can" self-checks.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div><div><h3>Teacher's Guide</h3><p>Step-by-step plans for all 24 sessions of every unit, with timings, scripts, answers and support and stretch ideas.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-5H5a2 2 0 0 0-2 2z"/></svg></div><div><h3>Audio</h3><p>Every story, song, chant, dialogue and listening task, recorded with natural American voices.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></div><div><h3>Videos</h3><p>Animated stories, unit openers, Ace's grammar and strategy explainers, and pronunciation clips.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/><path d="M7 11h5M7 15h3"/></svg></div><div><h3>Ace Talk Cards</h3><p>Numbered role-play and discussion cards, so every pair knows exactly what to say and do.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 5h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 5h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></div><div><h3>Ace English Readers</h3><p>Graded readers with the same characters and words as the units, each with listen-along audio.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h3>Digital platform</h3><p>Whiteboard books, self-marking practice, games, speaking practice with Ace, and progress for teachers and parents.</p></div></article>
+      <article class="item reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M15 5h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3"/><path d="M9 13l2 2 4-4"/></svg></div><div><h3>Assessments</h3><p>Placement test, unit quizzes, review and term tests with a speaking section in every test, plus rubrics.</p></div></article>
+    </div>
+    <p class="also reveal">Also included: <b>Speaking Passport</b>, <b>My Word Journal</b>, flashcards, classroom posters, graphic organizers and unit letters home.</p>
+  </div>
+</section>
+
+<!-- SAMPLE -->
+<section class="sample" id="sample">
+  <div class="wrap">
+    <div class="sample-top">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Look inside</span>
+        <h2>Real pages from Grade 1, Unit 1.</h2>
+        <p class="lead">Clean, bright pages that children love and teachers can use with no extra preparation. Tap a page to see it up close.</p>
+      </div>
+      <div class="unit-badge reveal"><b>Unit 1</b><span>Hello, Friends!</span></div>
+    </div>
+    <div class="pages">
+      <figure><button class="page reveal" data-full="assets/page_SB_p01.webp"><img src="assets/page_SB_p01.webp" alt="Student Book unit opener page: the Big Question, How do we make new friends?" width="900" height="1273" loading="lazy"><figcaption>Unit opener<small>Student Book</small></figcaption></button></figure>
+      <figure><button class="page reveal" data-full="assets/page_SB_p03.webp"><img src="assets/page_SB_p03.webp" alt="Student Book vocabulary page with greetings and times of day" width="900" height="1273" loading="lazy"><figcaption>Vocabulary<small>Student Book</small></figcaption></button></figure>
+      <figure><button class="page reveal" data-full="assets/page_SB_p06.webp"><img src="assets/page_SB_p06.webp" alt="Student Book story page: Hello, Ace!" width="900" height="1273" loading="lazy"><figcaption>Story<small>Student Book</small></figcaption></button></figure>
+      <figure><button class="page reveal" data-full="assets/page_SB_p11.webp"><img src="assets/page_SB_p11.webp" alt="Student Book Conversation Lab page with an Ace Talk Card role play" width="900" height="1273" loading="lazy"><figcaption>Conversation Lab<small>Student Book</small></figcaption></button></figure>
+      <figure><button class="page reveal" data-full="assets/page_SB_p15.webp"><img src="assets/page_SB_p15.webp" alt="Student Book World Window page: hello around the world" width="900" height="1273" loading="lazy"><figcaption>World Window<small>Student Book</small></figcaption></button></figure>
+      <figure><button class="page reveal" data-full="assets/page_WB_p03.webp"><img src="assets/page_WB_p03.webp" alt="Workbook practice page from Unit 1" width="900" height="1273" loading="lazy"><figcaption>Practice<small>Workbook</small></figcaption></button></figure>
+    </div>
+  </div>
+  <dialog id="viewer" aria-label="Page preview"><img id="viewerImg" alt=""><button id="viewerClose" aria-label="Close">×</button></dialog>
+</section>
+
+<!-- CHARACTERS -->
+<section id="characters">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Meet the characters</span>
+      <h2>Friends who grow up with your children.</h2>
+      <p class="lead">The same friends appear in the books, the audio, the videos and the platform. They grow one year older with every grade, and each one wears a signature color so even young children can find them on the page.</p>
+    </div>
+
+    <div class="ace-intro reveal">
+      <img src="assets/ace_globe.webp" alt="Ace holding a globe" width="380" height="520" loading="lazy">
+      <div>
+        <h3>Ace, your guide</h3>
+        <p class="lead" style="max-width:none">Ace is a cheerful orange letter A, and he is in every unit of every grade. He asks the Big Question, explains grammar in short videos, and cheers children on when they speak. Children who learn with Ace Phonics already know him well.</p>
+      </div>
+    </div>
+
+    <div class="cast">
+      <figure class="wide reveal">
+        <img src="assets/ace_street_lineup.webp" alt="The Ace Street friends and their families" width="1600" height="800" loading="lazy">
+        <figcaption>
+          <h3>The Ace Street friends · Grades 1&#8288;–&#8288;3</h3>
+          <p>Pam, her little brother Max, the twins Tim and Meg, and Gus, who is funny, clever and a wheelchair racer. They are the same friends children meet in the Ace Reading Tree readers.</p>
+          <div class="swatches"><i style="--s:#FFC928">Pam</i><i style="--s:#3FAE49">Max</i><i style="--s:#2F6FD1">Tim</i><i style="--s:#8E5BC7">Meg</i><i style="--s:#1FA89A">Gus</i></div>
+        </figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/g1_classmates_lineup.webp" alt="The Grade 1 classmates and their teacher, Ms. Amal" width="1600" height="800" loading="lazy">
+        <figcaption><h3>The classmates</h3><p>Omar, Sara, Nour, Adam, Lina and friends, with their teacher, Ms. Amal. Children see themselves in the class.</p></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/explorers_lineup.webp" alt="The Ace Explorers Club: Zain, Leo, Nour, Yasmin, Mia and Gus with Ms. Sarah" width="1600" height="900" loading="lazy">
+        <figcaption><h3>The Ace Explorers · Grades 4&#8288;–&#8288;6</h3><p>Yasmin, Zain, Nour, Leo, Mia and Gus form a school club with Ms. Sarah, exploring ideas, places and problems together.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PHONICS -->
+<section class="grades" id="phonics">
+  <div class="wrap phonics-grid">
+    <div class="reveal">
+      <span class="eyebrow">Made to work with Ace Phonics</span>
+      <h2 style="margin:10px 0 16px">Phonics teaches children to read. Ace English gives them something to say.</h2>
+      <p class="lead">In Grades 1&#8288;–&#8288;3, Ace English runs side by side with Ace Phonics. Our stories and spelling lists use the sounds and sight words children are learning in phonics that same term, so they can read Ace English texts with real success.</p>
+      <ul class="ticks">
+        <li><span>The same mascot and the same Ace Street friends in both courses.</span></li>
+        <li><span>Ace English teaches no phonics rules again. It puts them to work.</span></li>
+        <li><span>From Grade 4, Ace English carries spelling and word study on its own.</span></li>
+      </ul>
+      <p style="margin-top:22px"><a class="btn btn-line" href="https://acephonics.com" target="_blank" rel="noopener">Visit Ace Phonics</a></p>
+    </div>
+    <div class="map reveal" role="table" aria-label="How Ace English and Ace Phonics fit together">
+      <div class="map-row" role="row"><div role="columnheader">Grade</div><div role="columnheader">Term 1</div><div role="columnheader">Term 2</div></div>
+      <div class="map-row" role="row"><div role="cell">KG</div><div role="cell">Ace Phonics <span class="pill">Levels 1&#8288;–&#8288;4</span></div><div role="cell">before Ace English</div></div>
+      <div class="map-row" role="row"><div role="cell">Grade 1</div><div role="cell">Units 1&#8288;–&#8288;4 + <span class="pill">Level 5</span></div><div role="cell">Units 5&#8288;–&#8288;8 + <span class="pill">Level 6</span></div></div>
+      <div class="map-row" role="row"><div role="cell">Grade 2</div><div role="cell">Units 1&#8288;–&#8288;4 + <span class="pill">Level 7</span></div><div role="cell">Units 5&#8288;–&#8288;8 + <span class="pill">Level 8</span></div></div>
+      <div class="map-row" role="row"><div role="cell">Grade 3</div><div role="cell">Units 1&#8288;–&#8288;4 + <span class="pill">Level 9</span></div><div role="cell">Units 5&#8288;–&#8288;8 + <span class="pill">Level 10</span></div></div>
+      <div class="map-row" role="row"><div role="cell">Grades 4&#8288;–&#8288;6</div><div role="cell" style="grid-column:span 2">Ace English with its own spelling and word study</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">For schools</span>
+      <h2 style="margin:10px 0 16px">Bring Ace English to your school.</h2>
+      <p class="lead">We are now talking with schools for the 2027&#8288;–&#8288;28 school year. Tell us about your school and we will send you a sample unit and set up a short call or visit.</p>
+      <div class="who">
+        <span class="chip">Private and language schools</span>
+        <span class="chip">International schools</span>
+        <span class="chip">Learning centers</span>
+        <span class="chip">Parents</span>
+      </div>
+    </div>
+    <div class="offer reveal">
+      <img class="ace" src="assets/ace_handshake.webp" alt="" width="400" height="520" loading="lazy">
+      <h3>What you get</h3>
+      <ul class="ticks">
+        <li><span>A full sample unit: Student Book, Workbook and Teacher's Guide pages</span></li>
+        <li><span>A walk-through of the digital platform</span></li>
+        <li><span>A plan for teacher training and onboarding</span></li>
+      </ul>
+      <a class="btn btn-navy" id="mailBtn" href="mailto:info@acephonics.com?subject=Ace%20English%20for%20our%20school&amp;body=School%20name%3A%0ACity%20and%20country%3A%0AGrades%20and%20number%20of%20students%3A%0AYour%20name%20and%20role%3A%0APhone%20(optional)%3A%0A">Email us about your school</a>
+      <p class="note">Or write to <a href="mailto:info@acephonics.com">info@acephonics.com</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/logo.webp" alt="Ace English" width="900" height="367" loading="lazy">
+    <p>Ace English · a companion course to <a href="https://acephonics.com" target="_blank" rel="noopener">Ace Phonics</a><br>© 2026 Ace Learning. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// mobile menu
+const nav=document.getElementById('nav'),btn=document.getElementById('menuBtn');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
+// page viewer
+const dlg=document.getElementById('viewer'),vi=document.getElementById('viewerImg');
+document.querySelectorAll('.page').forEach(p=>p.addEventListener('click',()=>{vi.src=p.dataset.full;vi.alt=p.querySelector('img').alt;dlg.showModal()}));
+document.getElementById('viewerClose').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
