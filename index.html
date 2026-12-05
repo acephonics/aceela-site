@@ -286,6 +286,9 @@ header .nav ul a{color:#3D4659}
 header .nav ul a:hover{color:#1B2B4E}
 header .nav .btn{font-family:"Nunito",system-ui,sans-serif;font-size:14px;font-weight:600;line-height:20px;height:36px;padding:0 20px;border-width:0;box-shadow:none}
 header .nav .btn:hover{box-shadow:none}
+header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10px;background:#fff;color:#1B2B4E}
+.menu-login{display:none}
+@media (max-width:860px){.menu-login{display:list-item}}
 @media (max-width:760px){header .nav-logo img{height:36px}}
 .eyebrow{color:#9C430A}
 .hero h1 span,.fact b{color:#C4550E}
@@ -308,7 +311,9 @@ header .nav .btn:hover{box-shadow:none}
       <li><a href="#sample">Sample pages</a></li>
       <li><a href="#characters">Characters</a></li>
       <li><a href="#phonics">Ace Phonics</a></li>
+      <li class="menu-login"><a href="https://my.aceela.com/">Log in</a></li>
     </ul>
+    <a class="btn btn-line nav-login" href="https://my.aceela.com/">Log in</a>
     <a class="btn btn-navy" href="#contact">For schools</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
