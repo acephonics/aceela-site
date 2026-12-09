@@ -303,6 +303,11 @@ header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10
 .login-dlg .x{position:absolute;top:12px;right:12px;width:40px;height:40px;border:0;border-radius:50%;background:var(--soft);font-size:22px;line-height:1;cursor:pointer;color:var(--navy)}
 .login-err{background:#FDECEC;color:#B42318;border-radius:10px;padding:10px 12px;font-weight:600;font-size:15px}
 .login-err[hidden]{display:none}
+.login-dlg .or-line{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;margin:2px 0}
+.login-dlg .or-line::before,.login-dlg .or-line::after{content:"";flex:1;height:1px;background:var(--line)}
+.login-dlg .ace-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:2px solid #1B2B4E;border-radius:999px;background:#fff;color:#1B2B4E;font-weight:700;font-size:17px;padding:10px 20px;text-decoration:none}
+.login-dlg .ace-btn:hover{background:var(--soft)}
+.login-dlg .ace-btn img{width:22px;height:22px;border-radius:6px}
 
 @media (max-width:860px){.menu-login{display:list-item}}
 @media (max-width:760px){header .nav-logo img{height:36px}}
@@ -644,6 +649,9 @@ header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10
       <button type="submit" class="btn" id="loginGo">Log in</button>
       <a href="#contact" id="loginHelp" style="font-size:14px">No account? Ask your school</a>
     </div>
+    <div class="or-line">or</div>
+    <!-- Ace account sign-in runs on my.aceela.com (client "aceela" in backend/lib/account/sso.js); ace=1 starts it there -->
+    <a class="ace-btn" href="https://my.aceela.com/#/login?ace=1"><img src="assets/favicon.png" alt="" width="22" height="22">Continue with Ace account</a>
   </form>
 </dialog>
 
