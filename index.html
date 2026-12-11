@@ -287,7 +287,11 @@ header .nav ul a:hover{color:#1B2B4E}
 header .nav .btn{font-family:"Nunito",system-ui,sans-serif;font-size:14px;font-weight:600;line-height:20px;height:36px;padding:0 20px;border-width:0;box-shadow:none}
 header .nav .btn:hover{box-shadow:none}
 header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10px;background:#fff;color:#1B2B4E}
-.menu-login{display:none}
+header .nav ul{margin-left:40px}
+header .nav .nav-lib{margin-left:auto;margin-right:10px}
+header .nav .nav-lib + .nav-login{margin-left:0}
+.nav-lib[hidden],.menu-lib[hidden]{display:none!important}
+.menu-login,.menu-lib{display:none}
 /* log in pop-up (signs in to my.aceela.com, then opens the library there) */
 .login-dlg{background:#fff;max-height:none;border:0;border-radius:var(--r);padding:0;width:min(420px,calc(100vw - 32px));box-shadow:0 30px 80px rgba(27,43,78,.35);color:var(--navy)}
 .login-dlg::backdrop{background:rgba(14,24,48,.6)}
@@ -309,7 +313,7 @@ header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10
 .login-dlg .ace-btn:hover{background:var(--soft)}
 .login-dlg .ace-btn img{width:22px;height:22px;border-radius:6px}
 
-@media (max-width:860px){.menu-login{display:list-item}}
+@media (max-width:860px){.menu-login{display:list-item}.menu-lib:not([hidden]){display:list-item}header .nav ul{margin-left:0}}
 @media (max-width:760px){header .nav-logo img{height:36px}}
 .eyebrow{color:#9C430A}
 .hero h1 span,.fact b{color:#C4550E}
@@ -332,8 +336,10 @@ header .nav .nav-login{border:2px solid #1B2B4E;margin-left:auto;margin-right:10
       <li><a href="#sample">Sample pages</a></li>
       <li><a href="#characters">Characters</a></li>
       <li><a href="#phonics">Ace Phonics</a></li>
+      <li class="menu-lib" hidden><a href="https://my.aceela.com/">Library</a></li>
       <li class="menu-login"><a href="https://my.aceela.com/" data-login>Log in</a></li>
     </ul>
+    <a class="btn btn-navy nav-lib" href="https://my.aceela.com/" hidden>Library</a>
     <a class="btn btn-line nav-login" href="https://my.aceela.com/" data-login>Log in</a>
     <a class="btn btn-navy" href="#contact">For schools</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
@@ -676,13 +682,28 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
         p=document.getElementById('loginPw'),err=document.getElementById('loginErr'),go=document.getElementById('loginGo');
   if(!d||!d.showModal)return; // very old browsers keep the plain link to my.aceela.com
   const show=m=>{err.textContent=m;err.hidden=!m};
+  // signed in on my.aceela.com? then the header shows Library + Log out
+  let signedIn=false;
+  function setState(on){
+    signedIn=on;
+    document.querySelectorAll('[data-login]').forEach(a=>{a.textContent=on?'Log out':'Log in'});
+    document.querySelectorAll('.nav-lib,.menu-lib').forEach(el=>{el.hidden=!on});
+  }
+  async function check(){
+    try{const r=await fetch(APP+'api/auth/me',{credentials:'include'});const j=await r.json();setState(!!(j&&j.user));}catch(_){}
+  }
   async function open(e){
     e.preventDefault();
     nav.classList.remove('open');btn.setAttribute('aria-expanded',false);
-    try{const r=await fetch(APP+'api/auth/me',{credentials:'include'});const j=await r.json();if(j&&j.user){location.href=APP;return}}catch(_){}
+    if(signedIn){
+      try{await fetch(APP+'api/auth/sign-out',{method:'POST',credentials:'include'})}catch(_){}
+      setState(false);return;
+    }
     show('');p.value='';d.showModal();u.focus();
   }
   document.querySelectorAll('[data-login]').forEach(a=>a.addEventListener('click',open));
+  check();
+  window.addEventListener('pageshow',e=>{if(e.persisted)check()});
   document.getElementById('loginClose').onclick=()=>d.close();
   document.getElementById('loginHelp').onclick=()=>d.close();
   d.addEventListener('click',e=>{if(e.target===d)d.close()});
